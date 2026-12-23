@@ -276,7 +276,7 @@ heinrich-lexicon trusted de/lexicon de/frequency/forms.tsv --names de/names \
     --other-lexicon en/lexicon --other-forms en/frequency/forms.tsv \
     --morph-pack /tmp/packs/de-morph.pack --freq-pack /tmp/packs/de-freq.pack \
     --names-pack /tmp/packs/de-names.pack --exclude de/frequency/trusted_excluded.tsv \
-    -o de/frequency/trusted_forms.tsv
+    --selected de/frequency/trusted_selected.tsv -o de/frequency/trusted_forms.tsv
 ```
 
 Every entry is checked by the clean-room reviewer; the forms it disputes go into
@@ -284,6 +284,13 @@ Every entry is checked by the clean-room reviewer; the forms it disputes go into
 list. A disputed form is re-admitted only when it is clearly standard German from your own
 knowledge; in doubt it stays excluded. If you see a trusted form that is a misspelling, an old
 spelling or a name, report it instead of editing the list by hand.
+
+**Hand-selected forms** (`de/frequency/trusted_selected.tsv`). Ordinary words the generator has no
+evidence for (`verbal`, `Penicillin`, `Farce`) are chosen by hand, under the rules of §1, from the unknown
+forms of our own frequency list (`heinrich-lexicon trusted --candidates`). Only forms that are beyond
+doubt standard German as written; in doubt leave them out (a wrong entry hides a misspelling, a missing one
+only leaves a hint). After every change run `heinrich-lexicon trusted … --selected FILE --check-selected`; a
+form with a frequent neighbour needs the name of the waived test in `exception` and a `reason`.
 
 ## 5. Self-check (mandatory before handing in)
 

@@ -6,9 +6,9 @@ loads them as optional name lists (one `names` pack), default on.
 
 | file | content | columns |
 |---|---|---|
-| `given_names.tsv` | about 2,750 given names used in German-speaking schools: traditional and modern German names, names common in Turkish, Kurdish, Arabic, Persian, Albanian, Balkan, Slavic, Romance, Vietnamese and other migrant families; biblical, saints' and historical given names taught in religion and history (`Jesaja`, `Petrus`, `Theoderich`, `Nofretete`) | `name<TAB>gender` |
-| `surnames.tsv` | about 4,450 surnames: about 2,500 common surnames in Germany, Austria and Switzerland, including frequent names of migrant families (Turkish, Polish, Russian, South-Slavic, Albanian, Arabic, Vietnamese, Italian, Greek, ...), and about 1,950 names of persons of the school and general-education canon (see below) | `name<TAB>u` |
-| `places.tsv` | about 3,250 place names in their German form: continents, all countries (and historical states and regions often named in history lessons), German federal states, Austrian states, Swiss cantons, US states, Canadian provinces and other often named sub-national regions, about 900 cities and towns of Germany and ~250 of Austria, Switzerland, Luxembourg, Liechtenstein and South Tyrol, ~750 world cities (the capitals and large cities; with German exonyms: `Mailand`, `Breslau`, `Lüttich`), rivers, mountains and ranges, landscapes and regions, islands, seas and lakes | `name<TAB>gender<TAB>kind` |
+| `given_names.tsv` | about 2,860 given names used in German-speaking schools: traditional and modern German names, names common in Turkish, Kurdish, Arabic, Persian, Albanian, Balkan, Slavic, Romance, Vietnamese and other migrant families; biblical, saints' and historical given names taught in religion and history (`Jesaja`, `Petrus`, `Theoderich`, `Nofretete`) | `name<TAB>gender` |
+| `surnames.tsv` | about 4,530 surnames: about 2,500 common surnames in Germany, Austria and Switzerland, including frequent names of migrant families (Turkish, Polish, Russian, South-Slavic, Albanian, Arabic, Vietnamese, Italian, Greek, ...), and about 2,050 names of persons of the school and general-education canon and of the news (see below) | `name<TAB>u` |
+| `places.tsv` | about 3,270 place names in their German form: continents, all countries (and historical states and regions often named in history lessons), German federal states, Austrian states, Swiss cantons, US states, Canadian provinces and other often named sub-national regions, about 900 cities and towns of Germany and ~250 of Austria, Switzerland, Luxembourg, Liechtenstein and South Tyrol, ~750 world cities (the capitals and large cities; with German exonyms: `Mailand`, `Breslau`, `Lüttich`), rivers, mountains and ranges, landscapes and regions, islands, seas and lakes | `name<TAB>gender<TAB>kind` |
 
 Format rules (all files): UTF-8, LF line endings, tab separated, one name per line, sorted by
 name (accents folded), no header, no comment lines, each name once. `gender` is `m`, `f` or `u`
@@ -33,6 +33,12 @@ listed by the part that is not an ordinary word, usually the surname (`Goethe`, 
 `Voltaire`, `Konfuzius`); German forms of classical names are used (`Platon`, `Horaz`,
 `Tizian`). Given names of such persons that are not on the given-name list go to
 `given_names.tsv`.
+
+**Names in the news** (2026-12-23, a selective addition of 218 names). Politicians, athletes, film and
+media persons whose names everybody meets in newspapers (`Klitschko`, `Nowitzki`, `Trudeau`), frequent
+English and other given names of such persons (`Donald`, `William`) and places known from news and history
+(`Schengen`, `Wimbledon`, `Gorleben`). The rules below apply to them as well (left out: `Lahm`, `Lucke`,
+`Reus`, `Löw`, `Todd`).
 
 **Left out on purpose.** A canon name that is also an ordinary word (`Brecht`, `Händel`, `Fichte`,
 `Klee`, `Engels`, `Bohr`, `Ohm`, `Diesel`, `Zeppelin`, `Stifter`, `Frisch`, `Zweig`, `Hauptmann`,

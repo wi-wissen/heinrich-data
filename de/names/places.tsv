@@ -416,6 +416,7 @@ Bristol	n	city
 Britannien	n	historic
 Brixen	n	city
 Brno	n	city
+Broadway	m	region
 Brocken	m	mountain
 Bromberg	n	city
 Bronx	n	city
@@ -460,6 +461,7 @@ Burscheid	n	city
 Bürstadt	n	city
 Burundi	n	country
 Busan	n	city
+Butscha	n	city
 Butzbach	n	city
 Buxtehude	n	city
 Byzanz	n	historic
@@ -809,6 +811,7 @@ Extremadura	f	region
 Falkensee	n	city
 Falkland	f	island
 Falklandinseln	f	island
+Falludscha	n	city
 Falster	f	island
 Faro	n	city
 Färöer	u	country
@@ -909,6 +912,7 @@ Gardasee	m	water
 Garmisch	n	city
 Garmisch-Partenkirchen	n	city
 Garonne	f	river
+Garzweiler	n	city
 Gascogne	f	region
 Gastein	n	city
 Gaza	n	city
@@ -977,6 +981,7 @@ Gomel	n	city
 Gomera	f	island
 Goms	n	region
 Göppingen	n	city
+Gorleben	n	city
 Görlitz	n	city
 Goslar	n	city
 Gossau	n	city
@@ -1007,6 +1012,7 @@ Grodno	n	city
 Gronau	n	city
 Groningen	n	city
 Grönland	n	country
+Grosny	n	city
 Groß-Gerau	n	city
 Großbritannien	n	country
 Großglockner	m	mountain
@@ -1019,6 +1025,8 @@ Guadalquivir	m	river
 Guadeloupe	f	island
 Guadiana	m	river
 Guangzhou	n	city
+Guantanamo	n	city
+Guantánamo	n	city
 Guatemala	n	country
 Guayaquil	n	city
 Guben	n	city
@@ -1212,6 +1220,8 @@ Ibiza	n	island
 Idaho	n	state
 Idar-Oberstein	n	city
 Idarwald	m	mountain
+Idlib	n	city
+Idomeni	n	city
 Idstein	n	city
 Iller	f	river
 Illinois	n	state
@@ -1262,6 +1272,7 @@ Isère	f	river
 Iserlohn	n	city
 Isernhagen	n	city
 Isfahan	n	city
+Isjum	n	city
 Islamabad	n	city
 Island	n	country
 Isny	n	city
@@ -1469,6 +1480,7 @@ Kraichgau	m	region
 Krain	n	region
 Krakau	n	city
 Kraków	n	city
+Kramatorsk	n	city
 Krasnojarsk	n	city
 Krefeld	n	city
 Krems	n	city
@@ -1493,6 +1505,7 @@ Kufstein	n	city
 Kühlungsborn	n	city
 Kulmbach	n	city
 Kumasi	n	city
+Kundus	n	city
 Künzelsau	n	city
 Kurbrandenburg	n	historic
 Kurdistan	n	country
@@ -1652,6 +1665,7 @@ Lötschental	n	region
 Louisiana	n	state
 Louisville	n	city
 Lourdes	n	city
+Louvre	m	region
 Löwen	n	city
 Löwenburg	m	mountain
 Lowlands	u	region
@@ -1682,6 +1696,7 @@ Lusitanien	n	historic
 Lustenau	n	city
 Lutherstadt	n	city
 Lüttich	n	city
+Lützerath	n	city
 Luxemburg	n	country
 Luxor	n	city
 Luzern	n	state
@@ -1758,6 +1773,7 @@ Marshallinseln	u	country
 Martigny	n	city
 Martinique	f	island
 Maryland	n	state
+Masar	n	city
 Maschhad	n	city
 Maseru	n	city
 Maskat	n	city
@@ -1852,6 +1868,7 @@ Mödling	n	city
 Moers	n	city
 Mogadischu	n	city
 Möhnesee	m	water
+Mojave	f	region
 Moldau	f	country
 Moldawien	n	country
 Mölln	n	city
@@ -1881,6 +1898,7 @@ Montreux	n	city
 Morava	f	river
 Moresby	n	city
 Morges	n	city
+Moria	n	city
 Moritz	n	city
 Moroni	n	city
 Mosambik	n	country
@@ -2339,7 +2357,9 @@ Radolfzell	n	city
 Ragusa	n	city
 Rahden	n	city
 Rajasthan	n	state
+Rakka	n	city
 Ramallah	n	city
+Ramstein	n	city
 Randow	f	river
 Rangun	n	city
 Rapperswil	n	city
@@ -2548,6 +2568,7 @@ Schauinsland	m	mountain
 Schaumburg	n	historic
 Scheibbs	n	city
 Schelde	f	river
+Schengen	n	city
 Schiefergebirge	n	region
 Schifferstadt	n	city
 Schiras	n	city
@@ -2575,6 +2596,7 @@ Schussen	f	river
 Schutter	f	river
 Schwabach	n	city
 Schwaben	n	state
+Schwabing	n	region
 Schwalm	f	river
 Schwalmstadt	n	city
 Schwandorf	n	city
@@ -2705,6 +2727,7 @@ Stade	n	city
 Stadthagen	n	city
 Staffelsee	m	water
 Stalingrad	n	city
+Stanford	n	city
 Stans	n	city
 Starnberg	n	city
 Stavanger	n	city
@@ -3082,6 +3105,7 @@ Weiz	n	city
 Wellington	n	city
 Wels	n	city
 Welzheim	n	city
+Wembley	n	region
 Wendelstein	m	mountain
 Wenden	n	city
 Wendland	n	region
@@ -3140,6 +3164,7 @@ Willisau	n	city
 Wilna	n	city
 Wilnsdorf	n	city
 Wiltz	n	city
+Wimbledon	n	region
 Windhoek	n	city
 Windsor	n	city
 Winnenden	n	city

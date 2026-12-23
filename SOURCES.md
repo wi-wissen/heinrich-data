@@ -33,6 +33,13 @@ list was checked by the clean-room reviewer; the 315 forms it disputed are in
 `de/frequency/trusted_excluded.tsv` (form and kind of objection only, no reference value) and are
 never trusted.
 
+### Hand-selected trusted forms (`de/frequency/trusted_selected.tsv`)
+
+Our own data: 7,885 forms of `de/frequency/forms.tsv` (count ≥ 16) with their counts. AI author agents
+picked them from the forms our spell checker did not know, only from their own knowledge of German, and one author
+read the merged list in full and removed doubtful entries (2026-12-23). No dictionary, word list, third-party spell
+checker or web source was used.
+
 ## English word frequency list (`en/frequency/`)
 
 All counts were produced by our own scripts in `tools/frequency/` (clean-room: no third-party word list,

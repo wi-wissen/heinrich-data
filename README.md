@@ -17,7 +17,7 @@ build scripts and finished language packs.
   prepositions …), written by hand. Authoring protocol: `de/lexicon/AUTHORING.md`
 - `de/frequency/` – our own word-form frequency list, and `trusted_forms.tsv`: real words of it
   that the lexicon lacks, which the spell checker accepts (generated, `de/lexicon/AUTHORING.md` §4.11),
-  and `trusted_excluded.tsv`: forms the reviewer disputed, never trusted
+  `trusted_selected.tsv`: further ones chosen by hand, and `trusted_excluded.tsv`: forms the reviewer disputed, never trusted
 - `en/frequency/` – our own English word-form frequency list (with en-US/en-GB counts)
 - `fr/frequency/` – our own French word-form frequency list (fr-FR, elision split off;
   `fr/frequency/README.md`)
